@@ -53,7 +53,7 @@
     }
   });
 
-  // pretend intake forms: only non-sensitive selections are saved on this device
+  // intake forms: only non-sensitive selections are saved on this device
   document.querySelectorAll('form.demo-form').forEach(function (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -77,7 +77,7 @@
           var notice = document.createElement('p');
           notice.className = 'form-note';
           notice.setAttribute('role', 'alert');
-          notice.textContent = 'This browser could not save the pretend entry. Nothing was sent anywhere.';
+          notice.textContent = 'This browser could not save the entry. Submissions are not sent to staff.';
           form.insertBefore(notice, form.querySelector('button[type="submit"]'));
           return;
         }

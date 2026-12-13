@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <rect width="1000" height="1000" fill="#101014"/>
+  <path d="M360 160 L255 205 L150 350 L265 415 L305 352 L305 830 L695 830 L695 352 L735 415 L850 350 L745 205 L640 160 C622 232 565 265 500 265 C435 265 378 232 360 160 Z"
+        fill="#1a1a1e" stroke="#ffc61a" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M500 400 l75 43 v86 l-75 43 -75 -43 v-86 z" fill="none" stroke="#ffc61a" stroke-width="10"/>
+  <text x="500" y="640" font-family="Arial Black, Arial, sans-serif" font-size="86" font-weight="900" text-anchor="middle" fill="#ffc61a">BEE</text>
+  <text x="500" y="730" font-family="Arial Black, Arial, sans-serif" font-size="86" font-weight="900" text-anchor="middle" fill="#ffc61a">SMART</text>
+</svg>

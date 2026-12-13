@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop | Bee Smart</title>
+<meta name="description" content="Bee Smart logo tees in three colors. A pretend shop, $10 each, no real orders or payments.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="honey-bg">
+<header class="site-header" id="top">
+  <a class="brand" href="index.html">
+    <img src="assets/favicon.png" alt="Bee Smart bee logo" class="brand-logo">
+    <span class="brand-name"><span class="bee">Bee</span> <span class="smart">Smart</span></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="principal.html">Principal</a>
+    <a href="shop.html" class="active">Shop</a>
+    <a href="inbox.html">Inbox</a>
+    <a href="enroll.html" class="nav-cta">Enroll</a>
+  </nav>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <nav class="drawer" aria-label="Full site menu">
+    <img src="assets/favicon.png" alt="Bee Smart" class="drawer-logo">
+    <ul class="drawer-list">
+      <li><a class="dr-link" href="index.html">Home</a></li>
+      <li><a class="dr-link" href="inbox.html">Pretend Inbox</a></li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Enrollment</button>
+        <ul class="dr-sub">
+          <li><a href="enroll.html">Enrollment Application</a></li>
+          <li><a href="teacher-enroll.html">Teacher Application</a></li>
+        </ul>
+      </li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Discover</button>
+        <ul class="dr-sub">
+          <li><a href="principal.html">Principal Profile</a></li>
+          <li><a href="index.html#programs">Our Programs</a></li>
+          <li><a href="index.html#day">A Day at Bee Smart</a></li>
+        </ul>
+      </li>
+      <li><a class="dr-link" href="shop.html">Shop</a></li>
+    </ul>
+  </nav>
+  <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+</div>
+
+<main>
+  <section class="page-hero">
+    <span class="chip">Pretend merch shop</span>
+    <h1>Bee Smart <span class="w">Shop</span></h1>
+    <p class="page-hero-sub">Pick your favorite color. Bee Smart logo tees are <strong>$10 each.</strong></p>
+    <p class="shop-demo">Just for play. No real orders or payments.</p>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="shop-grid">
+      <article class="shop-card">
+        <img src="assets/tee-yellow.svg" alt="Honey yellow T-shirt with Bee Smart logo" width="1000" height="1000">
+        <div class="shop-card-body">
+          <div class="shop-card-heading"><h3>Honey Yellow Tee</h3><span class="shop-price">$10</span></div>
+          <p><span class="shop-swatch sw-yellow" aria-hidden="true"></span>Bee Smart logo tee</p>
+          <button class="btn" type="button" data-shirt="Honey Yellow Tee" aria-label="Add Honey Yellow Tee to pretend cart">Add to pretend cart</button>
+        </div>
+      </article>
+      <article class="shop-card">
+        <img src="assets/tee-black.svg" alt="Midnight black T-shirt with Bee Smart logo" width="1000" height="1000">
+        <div class="shop-card-body">
+          <div class="shop-card-heading"><h3>Midnight Black Tee</h3><span class="shop-price">$10</span></div>
+          <p><span class="shop-swatch sw-black" aria-hidden="true"></span>Bee Smart logo tee</p>
+          <button class="btn" type="button" data-shirt="Midnight Black Tee" aria-label="Add Midnight Black Tee to pretend cart">Add to pretend cart</button>
+        </div>
+      </article>
+      <article class="shop-card">
+        <img src="assets/tee-white.svg" alt="Cloud white T-shirt with Bee Smart logo" width="1000" height="1000">
+        <div class="shop-card-body">
+          <div class="shop-card-heading"><h3>Cloud White Tee</h3><span class="shop-price">$10</span></div>
+          <p><span class="shop-swatch sw-white" aria-hidden="true"></span>Bee Smart logo tee</p>
+          <button class="btn" type="button" data-shirt="Cloud White Tee" aria-label="Add Cloud White Tee to pretend cart">Add to pretend cart</button>
+        </div>
+      </article>
+    </div>
+
+    <details class="shop-cart" id="shop-cart">
+      <summary>Pretend cart <span id="cart-count" class="shop-count">0</span></summary>
+      <p id="cart-status" role="status">Your pretend cart is empty.</p>
+      <ul id="cart-items"></ul>
+      <button class="shop-clear" id="cart-clear" type="button" hidden>Clear cart</button>
+      <button class="shop-buy" id="cart-buy" type="button" disabled>Pretend buy</button>
+    </details>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <img src="assets/favicon.png" alt="Bee Smart" class="footer-logo">
+  <p class="footer-tag">Daycare • After School Program</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="enroll.html">Enrollment</a>
+    <a href="teacher-enroll.html">Teacher applications</a>
+    <a href="shop.html">Shop</a>
+    <a href="inbox.html">Inbox</a>
+  </div>
+  <p class="footer-copy">"Learn • Play • Grow" — buzzing since 2026. 🐝<br>A play-and-pretend site, just for fun. Nothing here is a real daycare.</p>
+</footer>
+<script src="script.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>

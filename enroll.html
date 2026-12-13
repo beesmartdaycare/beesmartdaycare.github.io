@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enrollment Application | Bee Smart</title>
+<meta name="description" content="Pretend enrollment application for Bee Smart Daycare & After School Program. Play only — entries stay on this device.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="honey-bg">
+<header class="site-header" id="top">
+  <a class="brand" href="index.html">
+    <img src="assets/favicon.png" alt="Bee Smart bee logo" class="brand-logo">
+    <span class="brand-name"><span class="bee">Bee</span> <span class="smart">Smart</span></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="principal.html">Principal</a>
+    <a href="shop.html">Shop</a>
+    <a href="inbox.html">Inbox</a>
+    <a href="enroll.html" class="nav-cta active">Enroll</a>
+  </nav>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <nav class="drawer" aria-label="Full site menu">
+    <img src="assets/favicon.png" alt="Bee Smart" class="drawer-logo">
+    <ul class="drawer-list">
+      <li><a class="dr-link" href="index.html">Home</a></li>
+      <li><a class="dr-link" href="inbox.html">Pretend Inbox</a></li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Enrollment</button>
+        <ul class="dr-sub">
+          <li><a href="enroll.html">Enrollment Application</a></li>
+          <li><a href="teacher-enroll.html">Teacher Application</a></li>
+        </ul>
+      </li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Discover</button>
+        <ul class="dr-sub">
+          <li><a href="principal.html">Principal Profile</a></li>
+          <li><a href="index.html#programs">Our Programs</a></li>
+          <li><a href="index.html#day">A Day at Bee Smart</a></li>
+        </ul>
+      </li>
+      <li><a class="dr-link" href="shop.html">Shop</a></li>
+    </ul>
+  </nav>
+  <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+</div>
+
+<main>
+  <section class="page-hero">
+    <span class="chip green" id="enrollOpenChip">Open today — come on in!</span>
+    <h1>Enrollment <span class="w">Application</span></h1>
+    <p class="page-hero-sub">Save your little bee's spot in the daycare or after school program.</p>
+  </section>
+
+  <section>
+    <div class="form-warning"><strong>Play only.</strong> This is a pretend application for a pretend daycare. Don't enter real names, phone numbers, or any real details — make something up! Nothing is sent anywhere; a copy of your choices saves only in this browser, on this device.</div>
+
+    <form class="demo-form" data-success="enrollSuccess" data-inbox-type="child-enrollment">
+      <div class="field">
+        <label for="cname">Little bee's first name</label>
+        <input type="text" id="cname" name="cname" placeholder="Any pretend name">
+        <p class="form-note">Pretend names only, please! This part is never saved.</p>
+      </div>
+      <div class="field">
+        <label for="room">Program</label>
+        <select id="room" name="room">
+          <option value="">Pick a program…</option>
+          <option>Honeybees Daycare (ages 2–3)</option>
+          <option>Busy Bees Daycare (ages 4–5)</option>
+          <option>Big Bees After School (ages 6–12)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ftpt">Schedule</label>
+        <select id="ftpt" name="ftpt">
+          <option value="">Pick a schedule…</option>
+          <option>Full-time (Monday–Friday)</option>
+          <option>Part-time (2–3 days a week)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Which days?</label>
+        <div class="day-checks">
+          <label><input type="checkbox" value="Mon">Mon</label>
+          <label><input type="checkbox" value="Tue">Tue</label>
+          <label><input type="checkbox" value="Wed">Wed</label>
+          <label><input type="checkbox" value="Thu">Thu</label>
+          <label><input type="checkbox" value="Fri">Fri</label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="start">When would you start?</label>
+        <select id="start" name="start">
+          <option value="">Pick one…</option>
+          <option>Right away</option>
+          <option>Next week</option>
+          <option>Next month</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="care">Anything extra?</label>
+        <select id="care" name="care">
+          <option value="">Pick one…</option>
+          <option>Just the regular day</option>
+          <option>Early drop-off (before 7 AM)</option>
+          <option>Late pickup (after 6 PM)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="notes">Anything the hive should know?</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Keep it pretend! This part is never saved."></textarea>
+        <p class="form-note">Free-text answers stay off the inbox — only your picks above get saved on this device.</p>
+      </div>
+      <button class="btn" type="submit">Send Application</button>
+    </form>
+
+    <div class="form-success" id="enrollSuccess" role="status">
+      <h2>Application received! 🐝</h2>
+      <p>Your pretend application is saved in the Pretend Inbox on this device. Principal Joshua will buzz back soon.</p>
+      <p style="margin-top:1rem"><a class="btn dark" href="inbox.html">Open the Pretend Inbox</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <img src="assets/favicon.png" alt="Bee Smart" class="footer-logo">
+  <p class="footer-tag">Daycare • After School Program</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="enroll.html">Enrollment</a>
+    <a href="teacher-enroll.html">Teacher applications</a>
+    <a href="shop.html">Shop</a>
+    <a href="inbox.html">Inbox</a>
+  </div>
+  <p class="footer-copy">"Learn • Play • Grow" — buzzing since 2026. 🐝<br>A play-and-pretend site, just for fun. Nothing here is a real daycare.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

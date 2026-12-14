@@ -60,7 +60,8 @@
       if (form.dataset.inboxType) {
         var allowed = {
           'child-enrollment': ['room', 'ftpt', 'start', 'care'],
-          'teacher-enrollment': ['trole', 'tages', 'thours', 'texp']
+          'teacher-enrollment': ['trole', 'tages', 'thours', 'texp'],
+          'principal-enrollment': ['pscope', 'phours', 'pexp']
         }[form.dataset.inboxType] || [];
         var fields = [];
         form.querySelectorAll('input:not([type="checkbox"]), select, textarea').forEach(function (control) {

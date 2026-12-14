@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Principal Application | Bee Smart</title>
+<meta name="description" content="Principal application for Bee Smart Daycare & After School Program.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="honey-bg">
+<header class="site-header" id="top">
+  <a class="brand" href="index.html">
+    <img src="assets/favicon.png" alt="Bee Smart bee logo" class="brand-logo">
+    <span class="brand-name"><span class="bee">Bee</span> <span class="smart">Smart</span></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="principal.html">Principal opening</a>
+    <a href="shop.html">Shop</a>
+    <a href="inbox.html">Inbox</a>
+    <a href="enroll.html" class="nav-cta">Enroll</a>
+  </nav>
+  <div class="hdr-btns">
+    <button class="allmenu-btn" id="bigMenuBtn" aria-label="Open full site menu">☰ Menu</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="big-menu" id="bigMenu" aria-hidden="true">
+  <nav class="drawer" aria-label="Full site menu">
+    <img src="assets/favicon.png" alt="Bee Smart" class="drawer-logo">
+    <ul class="drawer-list">
+      <li><a class="dr-link" href="index.html">Home</a></li>
+      <li><a class="dr-link" href="inbox.html">Inbox</a></li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Enrollment</button>
+        <ul class="dr-sub">
+          <li><a href="enroll.html">Enrollment Application</a></li>
+          <li><a href="teacher-enroll.html">Teacher Application</a></li>
+          <li><a href="principal-enroll.html">Principal Application</a></li>
+        </ul>
+      </li>
+      <li class="dr-group">
+        <button class="dr-link dr-toggle" type="button" aria-expanded="false"><span class="dr-plus">+</span>Discover</button>
+        <ul class="dr-sub">
+          <li><a href="principal.html">Principal opening</a></li>
+          <li><a href="index.html#programs">Our Programs</a></li>
+          <li><a href="index.html#day">A Day at Bee Smart</a></li>
+        </ul>
+      </li>
+      <li><a class="dr-link" href="shop.html">Shop</a></li>
+    </ul>
+  </nav>
+  <button class="big-menu-close" id="bigMenuClose" aria-label="Close menu">×</button>
+</div>
+
+<main>
+  <section class="page-hero">
+    <span class="chip green">Principal opening</span>
+    <h1>Principal <span class="w">Application</span></h1>
+    <p class="page-hero-sub">Bee Smart is accepting applications for the principal role.</p>
+  </section>
+
+  <section>
+    <div class="form-warning">Do not enter real personal details. Submissions save on this device only and are not sent to staff.</div>
+
+    <form class="demo-form" data-success="principalSuccess" data-inbox-type="principal-enrollment">
+      <div class="field">
+        <label for="pscope">What would you lead?</label>
+        <select id="pscope" name="pscope" required>
+          <option value="">Pick a program…</option>
+          <option>Daycare</option>
+          <option>After School Program</option>
+          <option>Both programs</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="phours">Best availability</label>
+        <select id="phours" name="phours" required>
+          <option value="">Pick an availability…</option>
+          <option>Mornings</option>
+          <option>Afternoons</option>
+          <option>After school hours</option>
+          <option>All day</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="pexp">Leadership experience</label>
+        <select id="pexp" name="pexp" required>
+          <option value="">Pick an experience level…</option>
+          <option>New to leadership</option>
+          <option>1–2 years</option>
+          <option>3+ years</option>
+        </select>
+      </div>
+      <p class="form-note">Selections save in this browser on this device only. Do not enter real personal details. No free-text answers are collected.</p>
+      <button class="btn" type="submit">Send Application</button>
+    </form>
+
+    <div class="form-success" id="principalSuccess" role="status">
+      <h2>Application received! 🐝</h2>
+      <p>Your principal application selections are saved in the Inbox on this device. Submissions are not sent to staff.</p>
+      <p style="margin-top:1rem"><a class="btn dark" href="inbox.html">Open the Inbox</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <img src="assets/favicon.png" alt="Bee Smart" class="footer-logo">
+  <p class="footer-tag">Daycare • After School Program</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="enroll.html">Enrollment</a>
+    <a href="teacher-enroll.html">Teacher applications</a>
+    <a href="principal-enroll.html">Principal applications</a>
+    <a href="shop.html">Shop</a>
+    <a href="inbox.html">Inbox</a>
+  </div>
+  <p class="footer-copy">"Learn • Play • Grow" — buzzing since 2026. 🐝<br></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

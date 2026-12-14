@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<style>.inbox-login{max-width:540px;margin:24px auto 36px;padding:24px;background:#17171c;border:2px solid var(--yellow);border-radius:18px}.inbox-login h2{color:var(--gold);margin-bottom:8px}.inbox-login label{display:block;margin:14px 0 5px;font-weight:800}.inbox-login input{width:100%;padding:12px;border:2px solid #555;border-radius:10px;background:#fff;color:#111;font:inherit}.inbox-login button{margin-top:16px}.inbox-login [role=alert]{color:#ff9dac;min-height:1.5em}</style>
 </head>
 <body class="honey-bg">
 <header class="site-header" id="top">
@@ -67,9 +68,12 @@
   </section>
 
   <section class="inbox-wrap" aria-label="Inbox" style="padding-top:0">
-    <div class="inbox-warning">This inbox is stored only in this browser on this device. Entries are not sent to staff and can be seen by anyone who uses this browser. No payment is processed.</div>
-    <div class="inbox-toolbar"><span class="inbox-count" id="inboxCount" aria-live="polite">Loading entries…</span><button class="btn btn-outline" id="clearInbox" type="button">Clear this device's inbox</button></div>
-    <div class="inbox-list" id="inboxList"></div>
+    <div class="inbox-login" id="inboxLoginPanel"><h2>Principal Badge Sign In</h2><p>Enter your badge number and password to view the inbox.</p><form id="inboxLoginForm"><label for="inboxBadge">Badge number</label><input id="inboxBadge" autocomplete="username" required><label for="inboxPassword">Password</label><input id="inboxPassword" type="password" autocomplete="current-password" required><button class="btn btn-primary" type="submit">Open Inbox</button><p id="inboxLoginError" role="alert"></p></form></div>
+    <div id="inboxProtected" hidden>
+      <div class="inbox-warning">This inbox is stored only in this browser on this device. Entries are not sent to staff and can be seen by anyone who uses this browser. No payment is processed.</div>
+      <div class="inbox-toolbar"><span class="inbox-count" id="inboxCount" aria-live="polite">Loading entries…</span><button class="btn btn-outline" id="clearInbox" type="button">Clear this device's inbox</button></div>
+      <div class="inbox-list" id="inboxList"></div>
+    </div>
   </section>
 </main>
 
@@ -145,7 +149,10 @@
     }
   });
   window.addEventListener('storage', render);
-  render();
+  var loginForm=document.getElementById('inboxLoginForm'), protectedInbox=document.getElementById('inboxProtected');
+  function unlock(){document.getElementById('inboxLoginPanel').hidden=true;protectedInbox.hidden=false;render();}
+  loginForm.addEventListener('submit',function(event){event.preventDefault();if(document.getElementById('inboxBadge').value.trim()!=='BEE-001'||document.getElementById('inboxPassword').value!=='Handprint2026'){document.getElementById('inboxLoginError').textContent='Badge number or password is incorrect.';return;}sessionStorage.setItem('beeInboxUnlocked','1');unlock();});
+  if(sessionStorage.getItem('beeInboxUnlocked')==='1')unlock();
 })();
 </script>
 <script src="script.js"></script>
